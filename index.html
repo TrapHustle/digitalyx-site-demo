@@ -4,372 +4,39 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Digitalyx, les pros du digital événementiel</title>
-<meta name="description" content="Inscriptions, badges imprimés sur place, contrôle des accès et rapports : l'accueil de vos événements, du premier invité au dernier.">
+<title>Digitalyx, refonte du site : deux propositions</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;family=Geist:wght@500;600;700&amp;display=swap">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
 <style>
-/* VOICE travail, direct et humain, de la même famille que DIGITALYX-VOTE
-   IDEA le poste de commande de l'accueil, puis la vitrine des événements accompagnés
-   PICTURE tableau de bord chevauché par un iPhone 15 ; vitrine de références en grande fenêtre à la Vercel
-   COLOUR clair : #FBFCFE, encre #101D35, bleu #1768E5, halos bleu et lavande ; sombre : #0A1120, encre #EEF2F8, bleu #6EA2FF
-   TYPE DM Sans 700 en capitales pour le titre, DM Sans 600 pour les grands titres
-   LAYOUT ouverture centrée ; vitrine en deux colonnes (récit à gauche, fenêtre à droite) ; grands titres ensuite ; tout s'empile sur téléphone */
-body{margin:0;font-family:"DM Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-h1,h2{font-family:Geist,"DM Sans",system-ui,sans-serif}
-*{box-sizing:border-box;min-width:0}
-.t-light{--bg:#FFFFFF;--soft:#F8FAFC;--ink:#101D35;--ink2:#5E6B81;--ink3:#6B778C;--line:#E7EBF0;--card:#FFFFFF;--accent:#1768E5;--hero:radial-gradient(circle at 0% 38%,#E3EEFF 0,rgba(227,238,255,0) 30%),radial-gradient(circle at 100% 62%,#ECE8FF 0,rgba(236,232,255,0) 28%),#FBFCFE;--pillbg:#F6F9FF;--pillline:#DCE8FB;--pillring:#E2EDFF;--win:#FFFFFF;--winbody:#F7F9FC;--winline:#DFE6F0;--winact:#EDF4FF;--bar:#D6E2F5;--barhi:#1768E5;--ph:#EEF2F7;--ok:#249C72;--btnbg:#1768E5;--btnink:#FFFFFF;--btnhov:#0C5BD1;--btnshadow:0 8px 20px rgba(23,104,229,.22);--glow:0 35px 90px rgba(35,63,103,.17),0 8px 25px rgba(35,63,103,.08);--iconbg:#EDF4FF;--pur:#7459D9;--purbg:#F0EDFF;--grn:#249C72;--grnbg:#E6F8F1;--toast:rgba(255,255,255,.96);--show:radial-gradient(60% 70% at 70% 40%,#E6EEFF 0,rgba(230,238,255,0) 70%),#F8FAFC}
-.t-dark{--bg:#0A1120;--soft:#0E1729;--ink:#EEF2F8;--ink2:#A7B2C7;--ink3:#8E9AB0;--line:#1E2A40;--card:#101A2E;--accent:#6EA2FF;--hero:radial-gradient(circle at 0% 38%,rgba(23,104,229,.28) 0,rgba(23,104,229,0) 32%),radial-gradient(circle at 100% 62%,rgba(116,89,217,.22) 0,rgba(116,89,217,0) 30%),#0A1120;--pillbg:#101A2E;--pillline:#24365A;--pillring:rgba(110,162,255,.2);--win:#0E1729;--winbody:#0B1424;--winline:#1E2A40;--winact:#15233F;--bar:#22365C;--barhi:#4D8DFF;--ph:#15203A;--ok:#5FD1A2;--btnbg:#1768E5;--btnink:#FFFFFF;--btnhov:#2F7AF0;--btnshadow:0 8px 24px rgba(23,104,229,.35);--glow:0 35px 90px rgba(0,0,0,.45);--iconbg:#15233F;--pur:#A895FF;--purbg:#221C40;--grn:#5FD1A2;--grnbg:#0F2F22;--toast:rgba(16,26,46,.96);--show:radial-gradient(60% 70% at 70% 40%,rgba(23,104,229,.18) 0,rgba(23,104,229,0) 70%),#070D1A}
-a{color:var(--accent)}a:hover{color:var(--ink)}
-.wrap{max-width:1240px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:12px;font:600 15px/1 "DM Sans",system-ui,sans-serif;text-decoration:none;cursor:pointer;border:1px solid transparent;transition:background .2s,border-color .2s;white-space:nowrap}
-.btn-p{background:var(--btnbg);color:var(--btnink);box-shadow:var(--btnshadow)}.btn-p:hover{background:var(--btnhov);color:var(--btnink)}
-.btn-o{background:var(--card);color:var(--ink);border-color:var(--line);box-shadow:0 3px 10px rgba(16,29,53,.04)}.btn-o:hover{border-color:var(--accent);color:var(--ink)}
-.btn-w{background:#FFFFFF;color:#1768E5;box-shadow:0 12px 28px rgba(7,42,95,.2)}.btn-w:hover{background:#EAF2FF;color:#1768E5}
-.stage{position:relative;height:600px;margin-top:72px}
-.stage-clip{position:relative}
-@media (max-width:980px){.stage-clip{margin-top:44px;overflow:hidden;-webkit-mask-image:linear-gradient(#000 72%,transparent);mask-image:linear-gradient(#000 72%,transparent)}.stage{width:1100px;margin-top:0;transform-origin:top left}}
-.win{position:absolute;left:5%;top:0;width:86%;height:600px}
-.phone-slot{position:absolute;right:0;top:96px;z-index:3}
-.toast{position:absolute;left:0;top:300px;z-index:3}
-.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.ev{border-top:1px solid var(--line)}
-.splash{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;background:var(--bg);transition:opacity .6s ease,visibility .6s}
-.splash-bar{width:220px;height:4px;border-radius:3px;background:var(--line);overflow:hidden}
-.splash-bar span{display:block;height:100%;width:0;border-radius:3px;background:var(--accent);animation:splashfill 3s cubic-bezier(.4,0,.2,1) forwards}
-.splash-mark{animation:splashpulse 1.6s ease-in-out infinite}
-@keyframes splashfill{0%{width:0}100%{width:100%}}
-@keyframes splashpulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
-@media (prefers-reduced-motion:reduce){.splash-mark{animation:none}.splash-bar span{animation-timing-function:linear}.splash{transition:none}}
-.evname{margin:0;font-family:Geist,"DM Sans",system-ui,sans-serif;font-size:clamp(30px,4vw,56px);line-height:1.04;letter-spacing:-0.04em;font-weight:600;color:var(--ink);text-wrap:balance}
-.evgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center;margin-top:clamp(28px,3vw,44px)}
-.evflip .evgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.evflip .evimg{order:2;justify-self:end}
-.evimg{position:relative;aspect-ratio:3/2;max-width:600px;width:100%;border-radius:16px;overflow:hidden;box-shadow:var(--glow);background:var(--ph)}
-.evimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-@media (max-width:980px){.evgrid,.evflip .evgrid{grid-template-columns:minmax(0,1fr);gap:24px}.evflip .evimg{order:0;justify-self:start}}
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;text-align:center}
-.big{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:48px;align-items:end;padding-block:64px;border-top:1px solid var(--line)}
-.cta{position:relative;overflow:hidden;border-radius:25px;background:#1768E5;color:#FFFFFF;padding:84px 30px;min-height:420px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
-.shape{position:absolute;border:1px solid rgba(255,255,255,.1);border-radius:50%;box-shadow:0 0 0 70px rgba(255,255,255,.025),0 0 0 140px rgba(255,255,255,.02)}
-.navlinks{display:flex;gap:30px}
-.btn:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-@media (max-width:980px){.show{grid-template-columns:minmax(0,1fr);gap:32px}.big{grid-template-columns:minmax(0,1fr);gap:16px;padding-block:44px}}
-@media (max-width:720px){.navlinks{display:none}.facts{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:8px}}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:'DM Sans',system-ui,sans-serif;color:#101D35;background:linear-gradient(180deg,#EDF4FF,#fff 60%)}
+.w{max-width:1040px;margin:0 auto;padding:72px 24px}
+.k{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#1768E5}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.08;letter-spacing:-.03em;margin:14px 0 16px}
+p.l{font-size:18px;line-height:1.6;color:#5E6B81;max-width:640px;margin:0}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:24px;margin-top:48px}
+a.c{display:block;text-decoration:none;color:inherit;background:#fff;border:1px solid #E7EBF0;border-radius:20px;overflow:hidden;box-shadow:0 30px 70px rgba(35,63,103,.12);transition:transform .2s,box-shadow .2s}
+a.c:hover{transform:translateY(-4px);box-shadow:0 40px 90px rgba(35,63,103,.18)}
+.v{height:200px;display:flex;align-items:center;justify-content:center;font-size:72px;font-weight:700;letter-spacing:-.04em}
+.c1 .v{background:linear-gradient(135deg,#1768E5,#5B9BFF);color:#fff}
+.c2 .v{background:#F5F5F7;color:#1D1D1F;font-family:-apple-system,BlinkMacSystemFont,'Helvetica Neue',sans-serif}
+.t{padding:24px 26px 28px}
+.t h2{margin:0 0 8px;font-size:22px;letter-spacing:-.02em}
+.t p{margin:0 0 18px;color:#5E6B81;line-height:1.55}
+.t span{font-weight:700;color:#1768E5}
+.n{margin-top:48px;font-size:14px;line-height:1.6;color:#5E6B81}
 </style>
-<style>body{background:#FFFFFF}</style>
 </head>
 <body>
-<div id="root" class="t-light" style="background: var(--bg); color: var(--ink); transition: background .3s, color .3s">
-
-<!-- Écran de chargement -->
-<div class="splash" role="status" aria-live="polite" id="splash" aria-hidden="false">
-<div class="splash-mark" style="display: flex; align-items: center; gap: 12px; color: var(--ink)">
-<span style="width: 40px; height: 40px; border-radius: 12px; background: #1768E5; color: #FFFFFF; display: grid; place-items: center; box-shadow: 0 10px 30px rgba(23,104,229,.35)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"></path></svg></span>
-<span style="font-weight: 700; font-size: 26px; letter-spacing: -0.8px">DIGITALYX</span>
+<div class="w">
+<div class="k">Digitalyx · refonte du site</div>
+<h1>Deux propositions de design</h1>
+<p class="l">Les deux versions reprennent exactement les mêmes pages et les mêmes textes. Seul le style change : couleurs, espacements et typographie. Chaque version compte 7 pages, que l'on parcourt depuis le menu.</p>
+<div class="g">
+<a class="c c1" href="c/index.html"><div class="v">C</div><div class="t"><h2>Style C · blanc et bleu</h2><p>Halos clairs, bleu vif, grands titres, cartes en relief.</p><span>Voir le site →</span></div></a>
+<a class="c c2" href="d/index.html"><div class="v">D</div><div class="t"><h2>Style D · épuré</h2><p>Très aéré, typographie système, menu translucide, sobriété.</p><span>Voir le site →</span></div></a>
 </div>
-<div class="splash-bar" aria-hidden="true"><span></span></div>
-<span style="font-size: 13px; color: var(--ink3)">Préparation de l&#39;accueil…</span>
+<p class="n">Version de travail. Les textes entre crochets restent à compléter, les noms et chiffres de l'application Exhibitor sont fictifs, et certaines photos sont des images d'illustration en attendant les vraies prises de vue.</p>
 </div>
-
-<!-- Ouverture -->
-<section id="top" style="background: var(--hero); overflow: hidden">
-<header style="border-bottom: 1px solid var(--line); background: var(--toast)">
-<div class="wrap" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 76px">
-<a href="#top" aria-label="Digitalyx, accueil" style="display: flex; align-items: center; gap: 9px; color: var(--ink); text-decoration: none">
-<span style="width: 29px; height: 29px; border-radius: 9px; background: #1768E5; color: #FFFFFF; display: grid; place-items: center"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"></path></svg></span>
-<span style="font-weight: 700; font-size: 21px; letter-spacing: -0.7px">DIGITALYX</span>
-</a>
-<nav class="navlinks" aria-label="Navigation principale">
-<a href="#references" style="color: var(--ink2); text-decoration: none; font-size: 15px; font-weight: 500">Références</a>
-<a href="#solution" style="color: var(--ink2); text-decoration: none; font-size: 15px; font-weight: 500">Solution</a>
-<a href="#demo" style="color: var(--ink2); text-decoration: none; font-size: 15px; font-weight: 500">Contact</a>
-</nav>
-<div style="display: flex; align-items: center; gap: 10px">
-<button type="button" id="themeBtn" aria-label="Passer en mode sombre" title="Passer en mode sombre" style="width: 42px; height: 42px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; display: flex; align-items: center; justify-content: center">
-<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path id="themeIcon" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg>
-</button>
-<a class="btn btn-p" href="#demo" style="min-height: 44px; font-size: 14px; padding: 0 18px">Demander une démo →</a>
-</div>
-</div>
-</header>
-
-<div class="wrap" style="padding-top: clamp(64px, 8vw, 100px); padding-bottom: clamp(80px, 10vw, 140px)">
-<div style="display: flex; flex-direction: column; align-items: center; text-align: center">
-<h1 style="margin: 0; font-size: clamp(40px, 6.6vw, 92px); line-height: 1; letter-spacing: -0.045em; font-weight: 600; color: var(--ink)">Les pros du digital<br><span style="color: var(--accent)">événementiel.</span></h1>
-<p style="margin: 26px 0 0; max-width: 680px; font-size: clamp(17px, 1.4vw, 19px); line-height: 1.68; color: var(--ink2)">Inscriptions, badges imprimés sur place, contrôle des accès et rapports réunis dans une seule plateforme. Nous prenons en charge l'accueil de vos événements, du premier invité au dernier.</p>
-<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 34px">
-<a class="btn btn-p" href="#demo">Demander une démo →</a>
-<a class="btn btn-o" href="#references">Voir nos références</a>
-</div>
-<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 24px; margin-top: 22px; font-size: 13px; color: var(--ink3)">
-<span><span style="color: var(--ok)">✓</span> Fonctionne sans internet</span>
-<span><span style="color: var(--ok)">✓</span> Badge imprimé sur place</span>
-<span><span style="color: var(--ok)">✓</span> Équipe présente le jour J</span>
-</div>
-</div>
-
-<!-- Composition produit -->
-<div class="stage-clip" id="stageClip">
-<div class="stage" id="stage">
-<div class="win" style="border: 1px solid var(--winline); border-radius: 18px; background: var(--winbody); overflow: hidden; box-shadow: var(--glow)">
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 0 24px; height: 64px; border-bottom: 1px solid var(--winline); background: var(--win)">
-<span style="display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 16px; letter-spacing: -0.5px"><span style="width: 24px; height: 24px; border-radius: 7px; background: #1768E5; color: #FFFFFF; display: grid; place-items: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"></path></svg></span>DIGITALYX</span>
-<span style="padding: 8px 12px; border: 1px solid var(--winline); border-radius: 8px; font-size: 13px; color: var(--ink2)">Forum national 2026 ⌄</span>
-<span style="font-size: 13px; color: var(--ink2)"><span style="color: var(--ok)">●</span> En direct</span>
-</div>
-<div style="display: flex; height: calc(100% - 64px)">
-<div class="dash-side" style="width: 190px; border-right: 1px solid var(--winline); background: var(--win); padding: 22px 14px; display: flex; flex-direction: column; gap: 4px; font-size: 14px; color: var(--ink3)">
-<span style="padding: 9px 10px; border-radius: 8px; background: var(--winact); color: var(--accent); font-weight: 600">Tableau de bord</span>
-<span style="padding: 9px 10px">Invités</span>
-<span style="padding: 9px 10px">Badges</span>
-<span style="padding: 9px 10px">Zones et accès</span>
-<span style="padding: 9px 10px">Bornes</span>
-<span style="padding: 9px 10px">Rapports</span>
-</div>
-<div class="dash-main" style="flex: 1; padding: 26px; display: flex; flex-direction: column; gap: 18px">
-<div>
-<div class="dash-hi" style="font-size: 22px; font-weight: 600; letter-spacing: -0.02em">Bonjour, équipe d'accueil</div>
-<div style="font-size: 13px; color: var(--ink3); margin-top: 4px">Jour 1 · ouverture des portes à 8 h</div>
-</div>
-<div class="kpis">
-<div class="kpi" style="border: 1px solid var(--winline); border-radius: 12px; padding: 16px; background: var(--win)"><span class="kpi-ic" style="width: 32px; height: 32px; border-radius: 9px; display: grid; place-items: center; background: var(--iconbg); color: var(--accent)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8"></path></svg></span><div class="kpi-l" style="font-size: 13px; color: var(--ink3); margin-top: 12px">Invités arrivés</div><div class="kpi-n" style="font-size: 28px; letter-spacing: -0.03em; font-weight: 600; margin-top: 4px"><span data-count="1862" data-group="hero">0</span></div><div class="kpi-s" style="font-size: 12px; color: var(--ok)">78 % des inscrits</div></div>
-<div class="kpi" style="border: 1px solid var(--winline); border-radius: 12px; padding: 16px; background: var(--win)"><span class="kpi-ic" style="width: 32px; height: 32px; border-radius: 9px; display: grid; place-items: center; background: var(--purbg); color: var(--pur)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 3h10v18H7zM10 7h4M9.5 15h5"></path></svg></span><div class="kpi-l" style="font-size: 13px; color: var(--ink3); margin-top: 12px">Badges imprimés</div><div class="kpi-n" style="font-size: 28px; letter-spacing: -0.03em; font-weight: 600; margin-top: 4px"><span data-count="1791" data-group="hero">0</span></div><div class="kpi-s" style="font-size: 12px; color: var(--ink3)">6 bornes actives</div></div>
-<div class="kpi" style="border: 1px solid var(--winline); border-radius: 12px; padding: 16px; background: var(--win)"><span class="kpi-ic" style="width: 32px; height: 32px; border-radius: 9px; display: grid; place-items: center; background: var(--grnbg); color: var(--grn)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6l8-3zM9 12l2 2 4-4"></path></svg></span><div class="kpi-l" style="font-size: 13px; color: var(--ink3); margin-top: 12px">Contrôles aux portes</div><div class="kpi-n" style="font-size: 28px; letter-spacing: -0.03em; font-weight: 600; margin-top: 4px"><span data-count="4236" data-group="hero">0</span></div><div class="kpi-s" style="font-size: 12px; color: var(--ink3)">27 accès refusés</div></div>
-</div>
-<div style="border: 1px solid var(--winline); border-radius: 12px; padding: 16px; flex: 1; display: flex; flex-direction: column; background: var(--win)">
-<div style="display: flex; justify-content: space-between; font-size: 13px"><span style="font-weight: 600">Arrivées par heure</span><span style="color: var(--ink3)">Pic à 9 h</span></div>
-<div style="flex: 1; display: flex; align-items: flex-end; gap: 10px; margin-top: 14px; min-height: 90px">
-
-<div style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 6px; height: 100%; justify-content: flex-end">
-<div style="width: 100%; height: 5%; border-radius: 4px; background: var(--bar)"></div>
-<span style="font-size: 12px; color: var(--ink3)">07h</span>
-</div>
-
-<div style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 6px; height: 100%; justify-content: flex-end">
-<div style="width: 100%; height: 55%; border-radius: 4px; background: var(--bar)"></div>
-<span style="font-size: 12px; color: var(--ink3)">08h</span>
-</div>
-
-<div style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 6px; height: 100%; justify-content: flex-end">
-<div style="width: 100%; height: 100%; border-radius: 4px; background: var(--barhi)"></div>
-<span style="font-size: 12px; color: var(--ink3)">09h</span>
-</div>
-
-<div style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 6px; height: 100%; justify-content: flex-end">
-<div style="width: 100%; height: 50%; border-radius: 4px; background: var(--bar)"></div>
-<span style="font-size: 12px; color: var(--ink3)">10h</span>
-</div>
-
-<div style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 6px; height: 100%; justify-content: flex-end">
-<div style="width: 100%; height: 20%; border-radius: 4px; background: var(--bar)"></div>
-<span style="font-size: 12px; color: var(--ink3)">11h</span>
-</div>
-
-<div style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 6px; height: 100%; justify-content: flex-end">
-<div style="width: 100%; height: 12%; border-radius: 4px; background: var(--bar)"></div>
-<span style="font-size: 12px; color: var(--ink3)">12h</span>
-</div>
-
-<div style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 6px; height: 100%; justify-content: flex-end">
-<div style="width: 100%; height: 28%; border-radius: 4px; background: var(--bar)"></div>
-<span style="font-size: 12px; color: var(--ink3)">13h</span>
-</div>
-
-<div style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 6px; height: 100%; justify-content: flex-end">
-<div style="width: 100%; height: 16%; border-radius: 4px; background: var(--bar)"></div>
-<span style="font-size: 12px; color: var(--ink3)">14h</span>
-</div>
-
-</div>
-</div>
-</div>
-</div>
-</div>
-
-<div class="toast" style="width: 240px; padding: 14px; display: flex; align-items: center; gap: 12px; border: 1px solid var(--line); border-radius: 14px; background: var(--toast); box-shadow: 0 14px 40px rgba(40,63,94,.18)">
-<span style="width: 34px; height: 34px; flex-shrink: 0; border-radius: 50%; background: #37B986; color: #FFFFFF; display: grid; place-items: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"></path></svg></span>
-<span style="display: flex; flex-direction: column; gap: 2px"><b style="font-size: 14px">Badge imprimé</b><span style="font-size: 12px; color: var(--ink3)">Aminata Koné · Délégation</span></span>
-</div>
-
-<div class="phone-slot">
-<!-- iPhone 15 -->
-<div role="img" aria-label="iPhone affichant un accès autorisé" style="position: relative; width: 236px; height: 500px; border-radius: 44px; padding: 9px; background: linear-gradient(145deg, #3A3F4B, #15171C); box-shadow: 0 0 0 1px #4A505E inset, 0 40px 90px -30px rgba(5,11,26,.6)">
-<div style="position: absolute; left: -3px; top: 100px; width: 3px; height: 24px; border-radius: 2px; background: #2A2E37"></div>
-<div style="position: absolute; left: -3px; top: 138px; width: 3px; height: 46px; border-radius: 2px; background: #2A2E37"></div>
-<div style="position: absolute; right: -3px; top: 156px; width: 3px; height: 70px; border-radius: 2px; background: #2A2E37"></div>
-<div style="position: relative; width: 100%; height: 100%; border-radius: 36px; overflow: hidden; background: #0E7C47; color: #FFFFFF; display: flex; flex-direction: column">
-<div style="display: flex; justify-content: space-between; align-items: center; padding: 12px 22px 0; height: 38px; font-size: 13px; font-weight: 600">
-<span>9:41</span>
-<span style="width: 74px; height: 22px; border-radius: 16px; background: #000000; position: absolute; left: 50%; top: 9px; transform: translateX(-50%)"></span>
-<svg width="50" height="11" viewBox="0 0 58 12" aria-hidden="true"><rect x="0" y="8" width="3" height="4" rx="1" fill="#FFFFFF"></rect><rect x="5" y="6" width="3" height="6" rx="1" fill="#FFFFFF"></rect><rect x="10" y="3" width="3" height="9" rx="1" fill="#FFFFFF"></rect><rect x="15" y="0" width="3" height="12" rx="1" fill="#FFFFFF"></rect><rect x="32" y="1" width="22" height="10" rx="3" fill="none" stroke="#FFFFFF"></rect><rect x="34" y="3" width="16" height="6" rx="1.5" fill="#FFFFFF"></rect><rect x="55" y="4" width="2" height="4" rx="1" fill="#FFFFFF"></rect></svg>
-</div>
-<div style="padding: 14px 20px 0; font-size: 13px; opacity: .85">Contrôle · Salle plénière</div>
-<div style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 0 18px; text-align: center">
-<div style="width: 68px; height: 68px; border-radius: 50%; background: rgba(255,255,255,.16); display: flex; align-items: center; justify-content: center">
-<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"></path></svg>
-</div>
-<div style="font-size: 22px; font-weight: 700; letter-spacing: -0.02em">Accès autorisé</div>
-<div style="font-size: 14px; opacity: .9">Aminata Koné</div>
-<div style="font-size: 12px; padding: 5px 12px; border-radius: 999px; background: rgba(255,255,255,.18)">Délégation officielle</div>
-</div>
-<div style="margin: 0 14px 14px; padding: 12px; border-radius: 16px; background: rgba(0,0,0,.18); font-size: 12px; display: flex; justify-content: space-between"><span>Entrées ici aujourd'hui</span><b><span data-count="1284" data-group="hero">0</span></b></div>
-<div style="width: 100px; height: 4px; border-radius: 3px; background: #FFFFFF; opacity: .8; margin: 0 auto 7px"></div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-
-<!-- Références : un événement par section -->
-<section id="references" style="background: var(--show); border-top: 1px solid var(--line)">
-<div class="wrap" style="max-width: 1320px; padding-top: clamp(80px, 10vw, 140px); padding-bottom: clamp(16px, 3vw, 40px)">
-<h2 style="margin: 0; font-size: clamp(30px, 3.6vw, 52px); line-height: 1.05; letter-spacing: -0.04em; font-weight: 600; color: var(--ink2)">Ils nous ont confié leur événement.</h2>
-</div>
-<article id="ev-0" class="ev">
-<div class="wrap" style="max-width: 1320px; padding-block: clamp(56px, 6vw, 96px)">
-<div style="font-size: 14px; font-weight: 600; color: var(--accent); margin-bottom: 12px"><span style="font-variant-numeric: tabular-nums">01</span> · Événement national · Abidjan</div>
-<h3 class="evname">Plan National de Développement <span style="color: var(--accent)">2026-2030</span></h3>
-<div class="evgrid">
-<div class="evimg" style="background: var(--ph)"><img src="images/pnd.jpg" alt="Officiels réunis sur scène devant l&#39;écran « Côte d&#39;Ivoire 2030, le rendez-vous », lors du groupe consultatif pour le financement du PND" style="object-position: 50% 45%"></div>
-<div>
-<p style="margin: 0; font-size: clamp(18px, 1.4vw, 21px); line-height: 1.4; letter-spacing: -0.015em; font-weight: 500; color: var(--ink)">Le groupe consultatif du PND 2026-2030 <span style="color: var(--ink3)">a accueilli gouvernement, bailleurs et délégations avec Digitalyx.</span></p>
-<p style="margin: 14px 0 0; font-size: 15px; line-height: 1.65; color: var(--ink2)">« Côte d&#39;Ivoire 2030, le rendez-vous. » Chaque invité accueilli, badgé et orienté, devant les officiels et la presse.</p>
-<div class="facts" id="facts-0" style="margin-top: 26px; text-align: left; border-top: 1px solid var(--line); padding-top: 18px">
-
-<div><div style="font-size: clamp(20px, 1.6vw, 24px); font-weight: 600; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; white-space: nowrap"><span data-count="2600" data-suffix="" data-group="ev-0">0</span></div><div style="font-size: 13px; color: var(--ink3); margin-top: 4px">participants accueillis</div></div>
-
-<div><div style="font-size: clamp(20px, 1.6vw, 24px); font-weight: 600; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; white-space: nowrap"><span data-count="40" data-suffix="" data-group="ev-0">0</span></div><div style="font-size: 13px; color: var(--ink3); margin-top: 4px">délégations</div></div>
-
-<div><div style="font-size: clamp(20px, 1.6vw, 24px); font-weight: 600; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; white-space: nowrap"><span data-count="2450" data-suffix="" data-group="ev-0">0</span></div><div style="font-size: 13px; color: var(--ink3); margin-top: 4px">badges imprimés</div></div>
-
-</div>
-</div>
-</div>
-</div>
-</article>
-<article id="ev-1" class="ev evflip">
-<div class="wrap" style="max-width: 1320px; padding-block: clamp(56px, 6vw, 96px)">
-<div style="font-size: 14px; font-weight: 600; color: var(--accent); margin-bottom: 12px"><span style="font-variant-numeric: tabular-nums">02</span> · Salon international · Parc des expositions</div>
-<h3 class="evname">SIREXE <span style="color: var(--accent)">2026</span></h3>
-<div class="evgrid">
-<div class="evimg" style="background: #FBF7F1; aspect-ratio: 4725 / 2234"><img src="images/sirexe.jpg" alt="Affiche du SIREXE, deuxième édition, « A new era for Africa » : un ouvrier en tenue orange tient la carte de l&#39;Afrique, du 18 au 22 novembre au Parc des expositions d&#39;Abidjan" style="object-fit: cover"></div>
-<div>
-<p style="margin: 0; font-size: clamp(18px, 1.4vw, 21px); line-height: 1.4; letter-spacing: -0.015em; font-weight: 500; color: var(--ink)">Le SIREXE 2026 <span style="color: var(--ink3)">a confié à Digitalyx cinq jours d&#39;accueil au Parc des expositions d&#39;Abidjan.</span></p>
-<p style="margin: 14px 0 0; font-size: 15px; line-height: 1.65; color: var(--ink2)">Deuxième édition, « A new era for Africa », du 18 au 22 novembre. Exposants, visiteurs professionnels et délégations.</p>
-<div class="facts" id="facts-1" style="margin-top: 26px; text-align: left; border-top: 1px solid var(--line); padding-top: 18px">
-
-<div><div style="font-size: clamp(20px, 1.6vw, 24px); font-weight: 600; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; white-space: nowrap"><span data-count="3900" data-suffix="" data-group="ev-1">0</span></div><div style="font-size: 13px; color: var(--ink3); margin-top: 4px">participants accueillis</div></div>
-
-<div><div style="font-size: clamp(20px, 1.6vw, 24px); font-weight: 600; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; white-space: nowrap"><span data-count="300" data-suffix="" data-group="ev-1">0</span></div><div style="font-size: 13px; color: var(--ink3); margin-top: 4px">exposants</div></div>
-
-<div><div style="font-size: clamp(20px, 1.6vw, 24px); font-weight: 600; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; white-space: nowrap"><span data-count="3800" data-suffix="" data-group="ev-1">0</span></div><div style="font-size: 13px; color: var(--ink3); margin-top: 4px">badges imprimés</div></div>
-
-</div>
-</div>
-</div>
-</div>
-</article>
-<article id="ev-2" class="ev">
-<div class="wrap" style="max-width: 1320px; padding-block: clamp(56px, 6vw, 96px)">
-<div style="font-size: 14px; font-weight: 600; color: var(--accent); margin-bottom: 12px"><span style="font-variant-numeric: tabular-nums">03</span> · Cérémonie officielle · Abidjan</div>
-<h3 class="evname">Cinquantenaire <span style="color: var(--accent)">de l&#39;ESCA</span></h3>
-<div class="evgrid">
-<div class="evimg" style="background: var(--ph)"><img src="images/esca.jpg" alt="Personnalités sur scène lors de la célébration du cinquantenaire de l&#39;ESCA" style="object-position: 50% 30%"></div>
-<div>
-<p style="margin: 0; font-size: clamp(18px, 1.4vw, 21px); line-height: 1.4; letter-spacing: -0.015em; font-weight: 500; color: var(--ink)">Le cinquantenaire de l&#39;ESCA <span style="color: var(--ink3)">a reçu ses hautes personnalités et anciens élèves avec Digitalyx.</span></p>
-<p style="margin: 14px 0 0; font-size: 15px; line-height: 1.65; color: var(--ink2)">« Honorer l&#39;héritage, façonner l&#39;avenir. » Cinquante ans de l&#39;école, célébrés en présence de hautes personnalités.</p>
-<div class="facts" id="facts-2" style="margin-top: 26px; text-align: left; border-top: 1px solid var(--line); padding-top: 18px">
-
-<div><div style="font-size: clamp(20px, 1.6vw, 24px); font-weight: 600; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; white-space: nowrap"><span data-count="2200" data-suffix="" data-group="ev-2">0</span></div><div style="font-size: 13px; color: var(--ink3); margin-top: 4px">invités accueillis</div></div>
-
-<div><div style="font-size: clamp(20px, 1.6vw, 24px); font-weight: 600; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; white-space: nowrap"><span data-count="50" data-suffix=" ans" data-group="ev-2">0 ans</span></div><div style="font-size: 13px; color: var(--ink3); margin-top: 4px">d&#39;histoire</div></div>
-
-<div><div style="font-size: clamp(20px, 1.6vw, 24px); font-weight: 600; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; white-space: nowrap"><span data-count="2050" data-suffix="" data-group="ev-2">0</span></div><div style="font-size: 13px; color: var(--ink3); margin-top: 4px">badges imprimés</div></div>
-
-</div>
-</div>
-</div>
-</div>
-</article>
-</section>
-
-<!-- Grands titres -->
-<section id="solution" style="padding-block: 72px 96px; background: var(--bg); border-top: 1px solid var(--line)">
-<div class="wrap">
-<div class="big" style="border-top: 0">
-<h2 style="margin: 0; font-size: clamp(36px, 5vw, 68px); line-height: 1.02; letter-spacing: -0.045em; font-weight: 600">Inviter. Accueillir.<br><span style="color: var(--accent)">Contrôler.</span></h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.6; color: var(--ink2)">De l'invitation au rapport final, une seule équipe et une seule plateforme.</p>
-</div>
-<div class="big">
-<h2 style="margin: 0; font-size: clamp(36px, 5vw, 68px); line-height: 1.02; letter-spacing: -0.045em; font-weight: 600">Un badge en main,<br>pas une file d'attente.</h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.6; color: var(--ink2)">Imprimé à la borne en quelques secondes, au modèle de chaque catégorie.</p>
-</div>
-<div class="big">
-<h2 style="margin: 0; font-size: clamp(36px, 5vw, 68px); line-height: 1.02; letter-spacing: -0.045em; font-weight: 600">Le réseau tombe ?<br><span style="color: var(--accent)">L'accueil continue.</span></h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.6; color: var(--ink2)">Chaque appareil garde la liste des invités et synchronise au retour du réseau.</p>
-</div>
-<div class="big">
-<h2 style="margin: 0; font-size: clamp(36px, 5vw, 68px); line-height: 1.02; letter-spacing: -0.045em; font-weight: 600">Zones réservées,<br><span style="color: var(--accent)">accès vérifié.</span></h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.6; color: var(--ink2)">Salon VIP, espace presse, salles des délégations : chaque entrée est authentifiée, seules les personnes accréditées passent.</p>
-</div>
-</div>
-</section>
-
-<!-- Appel final -->
-<section id="demo" style="padding-block: 20px 110px; background: var(--bg)">
-<div class="wrap">
-<div class="cta">
-<span class="shape" style="width: 420px; height: 420px; left: -220px; bottom: -230px"></span>
-<span class="shape" style="width: 340px; height: 340px; right: -180px; top: -170px"></span>
-<div style="position: relative; font-size: 14px; font-weight: 600; color: #C3DAFC">Démonstration gratuite</div>
-<h2 style="position: relative; margin: 14px 0 0; max-width: 760px; font-size: clamp(34px, 4.4vw, 52px); line-height: 1.1; letter-spacing: -0.035em; font-weight: 600; text-transform: uppercase">Votre prochain événement, entre les mains des pros.</h2>
-<p style="position: relative; margin: 18px 0 0; max-width: 520px; font-size: 17px; line-height: 1.6; color: #D7E7FF">Trente minutes pour vous montrer la borne, les badges et le contrôle d'accès, avec vos propres catégories d'invités.</p>
-<div style="position: relative; margin-top: 30px; display: flex; flex-direction: column; align-items: center; gap: 12px">
-<a class="btn btn-w" href="#demo">Demander une démo →</a>
-<span style="font-size: 13px; color: #C3DAFC">Réponse sous 24 h ouvrées [à confirmer]</span>
-</div>
-</div>
-</div>
-</section>
-
-<footer style="border-top: 1px solid var(--line); padding-block: 44px 52px; background: var(--bg)">
-<div class="wrap" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; font-size: 14px; color: var(--ink3)">
-<div style="display: flex; align-items: center; gap: 9px; color: var(--ink)"><span style="width: 26px; height: 26px; border-radius: 8px; background: #1768E5; color: #FFFFFF; display: grid; place-items: center"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"></path></svg></span><span style="font-weight: 700; font-size: 17px; letter-spacing: -0.5px">DIGITALYX</span></div>
-<div style="display: flex; flex-wrap: wrap; gap: 22px">
-<span>Téléphone [à compléter]</span>
-<span>E-mail [à compléter]</span>
-<a href="#top" style="color: var(--ink2); text-decoration: none">Mentions légales</a>
-<a href="#top" style="color: var(--ink2); text-decoration: none">Confidentialité</a>
-</div>
-<span>© 2026 INOVYX · Abidjan</span>
-</div>
-</footer>
-
-</div>
-<script>
-(function(){
-var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-var root=document.getElementById("root"),btn=document.getElementById("themeBtn"),icon=document.getElementById("themeIcon");
-var MOON="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z",SUN="M12 4V2M12 22v-2M4 12H2M22 12h-2M5.6 5.6L4.2 4.2M19.8 19.8l-1.4-1.4M5.6 18.4l-1.4 1.4M19.8 4.2l-1.4 1.4M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8z";
-function setTheme(d){root.className=d?"t-dark":"t-light";document.body.style.background=d?"#0A1120":"#FFFFFF";icon.setAttribute("d",d?SUN:MOON);var l=d?"Passer en mode clair":"Passer en mode sombre";btn.setAttribute("aria-label",l);btn.title=l;}
-var dark=false;btn.addEventListener("click",function(){dark=!dark;setTheme(dark);});
-function count(group){var els=document.querySelectorAll('[data-group="'+group+'"]');var t0=performance.now();
-function fmt(el,k){el.textContent=Math.round(+el.dataset.count*k).toLocaleString("fr-FR")+(el.dataset.suffix||"");}
-
-var dur=(group==="hero"?2400:4500)*(reduce?.6:1);t0=Date.now();var iv=setInterval(function(){var x=Math.min(Math.max((Date.now()-t0)/dur,0),1),k=Math.sin(x*Math.PI/2);els.forEach(function(el){fmt(el,k)});if(x>=1)clearInterval(iv);},40);}
-var clip=document.getElementById("stageClip"),stage=document.getElementById("stage");
-function fit(){var w=clip.clientWidth,sc=innerWidth<=980&&w?Math.min(1,w/1100):1;stage.style.transform=sc<1?"scale("+sc.toFixed(4)+")":"none";clip.style.height=sc<1?Math.round(560*sc)+"px":"auto";}
-fit();addEventListener("resize",fit);
-var seen={},ready=false;
-function onScroll(){if(!ready)return;for(var i=0;i<3;i++){if(seen[i])continue;var el=document.getElementById("facts-"+i);var r=el.getBoundingClientRect();if(r.top<innerHeight*.92&&r.bottom>0){seen[i]=true;count("ev-"+i);}}}
-addEventListener("scroll",onScroll,{passive:true});addEventListener("resize",onScroll);
-var t0=Date.now(),done=false,splash=document.getElementById("splash");
-function finish(){if(done)return;done=true;setTimeout(function(){splash.style.opacity=0;splash.style.visibility="hidden";splash.setAttribute("aria-hidden","true");ready=true;count("hero");onScroll();},Math.max(0,3000-(Date.now()-t0)));}
-if(document.readyState==="complete")finish();else addEventListener("load",finish);
-setTimeout(finish,6000);
-})();
-</script>
 </body>
 </html>
