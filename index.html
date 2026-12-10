@@ -4,39 +4,235 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Digitalyx, refonte du site : deux propositions</title>
+<title>Accueil, ancien design blanc et bleu</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Geist:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}
-body{margin:0;min-height:100vh;font-family:'DM Sans',system-ui,sans-serif;color:#101D35;background:linear-gradient(180deg,#EDF4FF,#fff 60%)}
-.w{max-width:1040px;margin:0 auto;padding:72px 24px}
-.k{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#1768E5}
-h1{font-size:clamp(32px,5vw,52px);line-height:1.08;letter-spacing:-.03em;margin:14px 0 16px}
-p.l{font-size:18px;line-height:1.6;color:#5E6B81;max-width:640px;margin:0}
-.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:24px;margin-top:48px}
-a.c{display:block;text-decoration:none;color:inherit;background:#fff;border:1px solid #E7EBF0;border-radius:20px;overflow:hidden;box-shadow:0 30px 70px rgba(35,63,103,.12);transition:transform .2s,box-shadow .2s}
-a.c:hover{transform:translateY(-4px);box-shadow:0 40px 90px rgba(35,63,103,.18)}
-.v{height:200px;display:flex;align-items:center;justify-content:center;font-size:72px;font-weight:700;letter-spacing:-.04em}
-.c1 .v{background:linear-gradient(135deg,#1768E5,#5B9BFF);color:#fff}
-.c2 .v{background:#F5F5F7;color:#1D1D1F;font-family:-apple-system,BlinkMacSystemFont,'Helvetica Neue',sans-serif}
-.t{padding:24px 26px 28px}
-.t h2{margin:0 0 8px;font-size:22px;letter-spacing:-.02em}
-.t p{margin:0 0 18px;color:#5E6B81;line-height:1.55}
-.t span{font-weight:700;color:#1768E5}
-.n{margin-top:48px;font-size:14px;line-height:1.6;color:#5E6B81}
+body{margin:0;background:#fff}
+a{color:#1768E5}a:hover{color:#101D35}
+h1,h2,h3{font-family:Geist,'DM Sans',system-ui,sans-serif}
+.w{max-width:1240px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.mn{display:flex;align-items:center;gap:24px;font-size:15px;font-weight:500}.mn a{color:#5E6B81;text-decoration:none}.mn a:hover{color:#101D35}
+.hs{position:relative}.sb{display:none;position:absolute;top:100%;left:-20px;padding-top:14px;min-width:280px;z-index:30}.hs:hover .sb,.hs:focus-within .sb{display:block}
+.sbi{background:#fff;border:1px solid #E7EBF0;border-radius:14px;padding:8px;box-shadow:0 35px 90px rgba(35,63,103,.17),0 8px 25px rgba(35,63,103,.08)}.sbi a{display:block;padding:11px 14px;border-radius:8px}.sbi a:hover{background:#EDF4FF;color:#1768E5}
+.bp{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:12px;background:#1768E5;color:#fff;font:600 15px/1 'DM Sans',system-ui,sans-serif;text-decoration:none;box-shadow:0 8px 20px rgba(23,104,229,.22);white-space:nowrap;box-sizing:border-box}.bp:hover{background:#0C5BD1;color:#fff}
+.bo{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:12px;background:#fff;color:#101D35;border:1px solid #E7EBF0;font:600 15px/1 'DM Sans',system-ui,sans-serif;text-decoration:none;box-shadow:0 3px 10px rgba(16,29,53,.04);white-space:nowrap;box-sizing:border-box}.bo:hover{border-color:#1768E5;color:#101D35}
+.cd{background:#fff;border:1px solid #E7EBF0;border-radius:16px;padding:28px;box-sizing:border-box;text-decoration:none;color:#101D35;display:block}a.cd:hover{border-color:#1768E5;box-shadow:0 35px 90px rgba(35,63,103,.12);color:#101D35}
+.ic{width:44px;height:44px;border-radius:12px;background:#EDF4FF;color:#1768E5;display:flex;align-items:center;justify-content:center}
+.big{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:48px;align-items:end;padding:52px 0;border-top:1px solid #E7EBF0}
+.slot{display:flex;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;color:#5E6B81;font-size:14px;font-weight:500;padding:12px}
+.mn a.bp,.mn a.bp:hover{color:#fff;font-weight:600}
+.bur{display:none}.wa{position:fixed;right:24px;bottom:24px;z-index:20}
+@media (max-width:980px){.mn .lk{display:none}.bur{display:inline-flex}.big{grid-template-columns:minmax(0,1fr);gap:12px}.h1{font-size:44px!important}.h2{font-size:34px!important}.ph,.ts{display:none!important}.stg{height:300px!important}.pic{width:100%!important;height:100%!important}}
+/*tel*/@media (max-width:560px){.w{padding-left:20px!important;padding-right:20px!important}.mn{gap:10px}.mn a.bp,.mn a.pl{display:none!important}.h1{font-size:36px!important;line-height:1.08!important}.h2{font-size:30px!important}.h2s{font-size:26px!important}.sec{padding-top:56px!important;padding-bottom:56px!important}.cd{padding:22px}.bp,.bo,.pl{white-space:normal;text-align:center}.stg{height:260px!important}}
 </style>
 </head>
 <body>
+<div style="font-family:'DM Sans',system-ui,sans-serif;color:#101D35;min-height:100vh;position:relative;-webkit-font-smoothing:antialiased">
+
+<header style="position:sticky;top:0;z-index:10;border-bottom:1px solid #E7EBF0;background:rgba(255,255,255,.96)">
+<div class="w" style="display:flex;align-items:center;justify-content:space-between;gap:16px;height:76px">
+<a href="index.html" aria-label="Digitalyx, accueil" style="display:flex;align-items:center;gap:9px;color:#101D35;text-decoration:none;flex:none">
+<span style="width:29px;height:29px;border-radius:9px;background:#1768E5;color:#fff;display:flex;align-items:center;justify-content:center"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"></path></svg></span>
+<span style="font-weight:700;font-size:21px;letter-spacing:-0.7px">DIGITALYX</span>
+</a>
+<nav class="mn" aria-label="Menu principal">
+<a class="lk" href="index.html" style="color:#101D35;font-weight:600">Accueil</a>
+<div class="lk hs"><a href="solution.html">Solution ▾</a><div class="sb"><div class="sbi">
+<a href="solution.html">Conseil et accompagnement</a><a href="solution.html">Digitalyx Online</a><a href="solution.html">Digitalyx Kiosk &amp; Desk</a><a href="solution.html">Digitalyx Check</a><a href="business.html">Digitalyx Business</a><a href="solution.html">Reporting</a>
+</div></div></div>
+<a class="lk" href="references.html">Références</a>
+<a class="lk" href="materiel.html">Matériel</a>
+<a class="lk" href="jyserai.html">Campagne J'y serai</a>
+<a class="lk" href="#">Connexion</a>
+<a class="bp" href="contact.html" style="min-height:44px;font-size:14px;padding:0 18px">Demander une démo →</a>
+<button class="bur bo" type="button" aria-label="Ouvrir le menu" style="min-height:44px;padding:0 12px;cursor:pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg></button>
+</nav>
+</div>
+</header>
+
+<section style="background:radial-gradient(circle at 0% 38%,#E3EEFF 0,rgba(227,238,255,0) 30%),radial-gradient(circle at 100% 62%,#ECE8FF 0,rgba(236,232,255,0) 28%),#FBFCFE;overflow:hidden">
+<div class="w" style="display:flex;flex-wrap:wrap;align-items:center;gap:56px;padding-top:88px;padding-bottom:112px">
+<div style="flex:1 1 500px;min-width:0">
+<p style="margin:0 0 18px;font-size:14px;font-weight:600;color:#1768E5">Accréditation · Badges · Contrôle d'accès</p>
+<h1 class="h1" style="margin:0;font-size:58px;line-height:1.04;letter-spacing:-0.045em;font-weight:600">De l'inscription à l'émargement, <span style="color:#1768E5">gérez toutes vos accréditations.</span></h1>
+<p style="margin:26px 0 0;max-width:520px;font-size:19px;line-height:1.68;color:#5E6B81">Inscriptions en ligne, badges nominatifs imprimés sur place, accès contrôlés et rapports en temps réel.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:34px">
+<a class="bp" href="contact.html">Demander une démo →</a>
+<a class="bo" href="solution.html">Voir la solution</a>
+</div>
+</div>
+<div class="stg" style="flex:1 1 460px;min-width:0;position:relative;height:540px">
+<img src="assets/bornes-kiosk-gros-plan-main.jpg" alt="Une participante touche l'écran d'une borne Kiosk Digitalyx" class="pic" style="position:absolute;left:0;top:0;width:84%;height:88%;border:1px solid #DFE6F0;border-radius:18px;background:#EEF2F7;box-shadow:0 35px 90px rgba(35,63,103,.17),0 8px 25px rgba(35,63,103,.08);display:block;box-sizing:border-box;object-fit:cover">
+<div class="ts" style="position:absolute;left:-20px;bottom:28px;width:240px;padding:14px;display:flex;align-items:center;gap:12px;border:1px solid #E7EBF0;border-radius:14px;background:rgba(255,255,255,.96);box-shadow:0 14px 40px rgba(40,63,94,.18);box-sizing:border-box">
+<span style="width:34px;height:34px;flex:none;border-radius:50%;background:#249C72;color:#fff;display:flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"></path></svg></span>
+<span style="display:flex;flex-direction:column;gap:2px"><b style="font-size:14px">Badge imprimé</b><span style="font-size:12px;color:#5E6B81">[Nom du participant] · Délégation</span></span>
+</div>
+<div class="ph" role="img" aria-label="Téléphone affichant un accès autorisé par Digitalyx Check" style="position:absolute;right:0;bottom:0;width:190px;height:390px;border-radius:38px;padding:8px;background:#1B1E25;box-shadow:0 0 0 1px #4A505E inset,0 40px 90px -30px rgba(5,11,26,.6);box-sizing:border-box">
+<div style="width:100%;height:100%;border-radius:31px;overflow:hidden;background:#0E7C47;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:20px;box-sizing:border-box">
+<span style="width:60px;height:60px;border-radius:50%;background:rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"></path></svg></span>
+<b style="font-family:Geist,'DM Sans',sans-serif;font-size:20px;letter-spacing:-0.02em">Accès autorisé</b>
+<span style="font-size:13px;opacity:.9">[Nom du participant]<br>Zone plénière</span>
+<span style="margin-top:28px;font-size:12px;font-weight:600;opacity:.85">Digitalyx Check</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding:56px 0;border-bottom:1px solid #E7EBF0">
 <div class="w">
-<div class="k">Digitalyx · refonte du site</div>
-<h1>Deux propositions de design</h1>
-<p class="l">Les deux versions reprennent exactement les mêmes pages et les mêmes textes. Seul le style change : couleurs, espacements et typographie. Chaque version compte 7 pages, que l'on parcourt depuis le menu.</p>
-<div class="g">
-<a class="c c1" href="c/index.html"><div class="v">C</div><div class="t"><h2>Style C · blanc et bleu</h2><p>Halos clairs, bleu vif, grands titres, cartes en relief.</p><span>Voir le site →</span></div></a>
-<a class="c c2" href="d/index.html"><div class="v">D</div><div class="t"><h2>Style D · épuré</h2><p>Très aéré, typographie système, menu translucide, sobriété.</p><span>Voir le site →</span></div></a>
+<p style="margin:0 0 24px;text-align:center;font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#5E6B81">Ils nous font confiance</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px">
+<img src="assets/logo-artci.png" alt="Logo ARTCI" style="width:100%;height:56px;border-radius:12px;background:#fff;border:1px solid #E5E9F0;font-size:13px;display:block;box-sizing:border-box;object-fit:contain;padding:8px 16px">
+<img src="assets/logo-sirexe-2026.jpg" alt="Logo SIREXE 2026" style="width:100%;height:56px;border-radius:12px;background:#fff;border:1px solid #E5E9F0;font-size:13px;display:block;box-sizing:border-box;object-fit:contain;padding:8px 16px">
+<img src="assets/logo-yadec.png" alt="Logo Yadec" style="width:100%;height:56px;border-radius:12px;background:#fff;border:1px solid #E5E9F0;font-size:13px;display:block;box-sizing:border-box;object-fit:contain;padding:8px 16px">
+<img src="assets/logo-ministere-fonction-publique.jpg" alt="Logo Ministère de la Fonction publique" style="width:100%;height:56px;border-radius:12px;background:#fff;border:1px solid #E5E9F0;font-size:13px;display:block;box-sizing:border-box;object-fit:contain;padding:8px 16px">
+<img src="assets/logo-mairie-port-bouet.jpg" alt="Logo Mairie de Port-Bouët" style="width:100%;height:56px;border-radius:12px;background:#fff;border:1px solid #E5E9F0;font-size:13px;display:block;box-sizing:border-box;object-fit:contain;padding:8px 16px">
+<img src="assets/logo-dia-consulting.png" alt="Logo DIA Consulting" style="width:100%;height:56px;border-radius:12px;background:#fff;border:1px solid #E5E9F0;font-size:13px;display:block;box-sizing:border-box;object-fit:contain;padding:8px 16px">
 </div>
-<p class="n">Version de travail. Les textes entre crochets restent à compléter, les noms et chiffres de l'application Exhibitor sont fictifs, et certaines photos sont des images d'illustration en attendant les vraies prises de vue.</p>
 </div>
+</section>
+
+<section style="padding:96px 0 40px">
+<div class="w">
+<p style="margin:0 0 10px;font-size:14px;font-weight:600;color:#1768E5">Le parcours</p>
+<h2 class="h2" style="margin:0 0 40px;font-size:52px;line-height:1.05;letter-spacing:-0.04em;font-weight:600">Avant, pendant et après <span style="color:#1768E5">votre événement</span></h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px">
+<div class="cd"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M19 8v6M22 11h-6"></path></svg></div><p style="margin:22px 0 6px;font-size:14px;font-weight:600;color:#1768E5">Avant</p><h3 style="margin:0 0 8px;font-size:26px;line-height:1.1;letter-spacing:-0.03em;font-weight:600">Inscriptions et accréditations</h3><p style="margin:0;font-size:16px;line-height:1.65;color:#5E6B81">Formulaire en ligne, validation et envoi du pass.</p></div>
+<div class="cd"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"></rect><circle cx="12" cy="10" r="3"></circle><path d="M8 17h8"></path></svg></div><p style="margin:22px 0 6px;font-size:14px;font-weight:600;color:#1768E5">Jour J</p><h3 style="margin:0 0 8px;font-size:26px;line-height:1.1;letter-spacing:-0.03em;font-weight:600">Badges et émargement</h3><p style="margin:0;font-size:16px;line-height:1.65;color:#5E6B81">Émargement sur borne ou PC, badge nominatif imprimé sur place.</p></div>
+<div class="cd"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"></path><path d="M7 15l4-4 3 3 5-6"></path></svg></div><p style="margin:22px 0 6px;font-size:14px;font-weight:600;color:#1768E5">Après</p><h3 style="margin:0 0 8px;font-size:26px;line-height:1.1;letter-spacing:-0.03em;font-weight:600">Rapports</h3><p style="margin:0;font-size:16px;line-height:1.65;color:#5E6B81">Présences et accès en temps réel, bilan et recommandations.</p></div>
+</div>
+</div>
+</section>
+
+<section style="padding:56px 0 96px">
+<div class="w">
+<p style="margin:0 0 10px;font-size:14px;font-weight:600;color:#1768E5">Fonctions clés</p>
+<h2 class="h2" style="margin:0 0 40px;font-size:52px;line-height:1.05;letter-spacing:-0.04em;font-weight:600">L'écosystème <span style="color:#1768E5">Digitalyx</span></h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px">
+<a class="cd" href="solution.html"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"></rect><path d="M8 8h8M8 12h8M8 16h5"></path></svg></div><h3 style="margin:22px 0 4px;font-size:22px;font-weight:600;letter-spacing:-0.02em">Online</h3><p style="margin:0 0 10px;font-size:14px;font-weight:600;color:#1768E5">Inscriptions</p><p style="margin:0 0 18px;font-size:15px;line-height:1.6;color:#5E6B81">Formulaire personnalisé, pass envoyé, rappels J-7, J-3, J-1.</p><span style="font-size:15px;font-weight:600;color:#1768E5">Découvrir →</span></a>
+<a class="cd" href="solution.html"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="12" rx="2"></rect><path d="M8 21h8M12 15v6"></path></svg></div><h3 style="margin:22px 0 4px;font-size:22px;font-weight:600;letter-spacing:-0.02em">Kiosk &amp; Desk</h3><p style="margin:0 0 10px;font-size:14px;font-weight:600;color:#1768E5">Accueil et impression des badges</p><p style="margin:0 0 18px;font-size:15px;line-height:1.6;color:#5E6B81">Émargement sur borne ou PC, badge imprimé sur place.</p><span style="font-size:15px;font-weight:600;color:#1768E5">Découvrir →</span></a>
+<a class="cd" href="solution.html"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V5a1 1 0 0 1 1-1h2M17 4h2a1 1 0 0 1 1 1v2M20 17v2a1 1 0 0 1-1 1h-2M7 20H5a1 1 0 0 1-1-1v-2"></path><path d="M8 12h8"></path></svg></div><h3 style="margin:22px 0 4px;font-size:22px;font-weight:600;letter-spacing:-0.02em">Check</h3><p style="margin:0 0 10px;font-size:14px;font-weight:600;color:#1768E5">Contrôle d'accès</p><p style="margin:0 0 18px;font-size:15px;line-height:1.6;color:#5E6B81">Accès vérifiés, flux maîtrisés, sécurité renforcée.</p><span style="font-size:15px;font-weight:600;color:#1768E5">Découvrir →</span></a>
+<a class="cd" href="business.html"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"></rect><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"></path></svg></div><h3 style="margin:22px 0 4px;font-size:22px;font-weight:600;letter-spacing:-0.02em">Business</h3><p style="margin:0 0 10px;font-size:14px;font-weight:600;color:#1768E5">Exposants</p><p style="margin:0 0 18px;font-size:15px;line-height:1.6;color:#5E6B81">Les exposants captent leurs visiteurs avec l'application Exhibitor.</p><span style="font-size:15px;font-weight:600;color:#1768E5">Découvrir →</span></a>
+</div>
+</div>
+</section>
+
+<section style="padding:96px 0 0;background:radial-gradient(60% 70% at 70% 40%,#E6EEFF 0,rgba(230,238,255,0) 70%),#F8FAFC">
+<div class="w" style="margin-bottom:40px">
+<p style="margin:0 0 10px;font-size:14px;font-weight:600;color:#1768E5">En action · SIREXE 2026</p>
+<h2 class="h2" style="margin:0;font-size:56px;line-height:1.04;letter-spacing:-0.04em;font-weight:600"><span style="color:#1768E5">15</span> postes déployés</h2>
+</div>
+<div style="position:relative;width:100%;height:640px;overflow:hidden;border-top:1px solid #DFE6F0;border-bottom:1px solid #DFE6F0">
+<video src="assets/video-arrivee-sirexe-2026-verticale.mp4" aria-hidden="true" tabindex="-1" muted="" autoplay="" loop="" playsinline="" preload="auto" style="position:absolute;left:-60px;top:-60px;width:calc(100% + 120px);height:calc(100% + 120px);object-fit:cover;filter:blur(40px) brightness(.5)"></video><video src="assets/video-arrivee-sirexe-2026-verticale.mp4" controls="" playsinline="" preload="metadata" aria-label="Vidéo : arrivée des participants au SIREXE 2026" style="position:relative;display:block;height:100%;width:auto;max-width:100%;margin:0 auto;background:#000"></video>
+</div>
+</section>
+
+<section style="padding:96px 0">
+<div class="w" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:64px;align-items:center">
+<div>
+<p style="margin:0 0 10px;font-size:14px;font-weight:600;color:#1768E5">J'y serai</p>
+<h2 class="h2" style="margin:0 0 18px;font-size:52px;line-height:1.05;letter-spacing:-0.04em;font-weight:600">Faites parler de votre événement</h2>
+<p style="margin:0 0 30px;font-size:18px;line-height:1.65;color:#5E6B81">Vos participants créent une affiche à leur photo, aux couleurs de l'événement, et la partagent sur WhatsApp et les réseaux sociaux.</p>
+<a class="bo" href="jyserai.html">En savoir plus</a>
+</div>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:center">
+<div data-picture-slot class="slot" style="width:100%;aspect-ratio:3 / 4;border-radius:14px;background:#EEF2F7;font-size:13px;box-shadow:0 20px 50px rgba(35,63,103,.14)">Visuel J'y serai</div>
+<div data-picture-slot class="slot" style="width:100%;aspect-ratio:3 / 4;border-radius:14px;background:#EEF2F7;font-size:13px;box-shadow:0 20px 50px rgba(35,63,103,.14);transform:translateY(-28px)">Visuel J'y serai</div>
+<div data-picture-slot class="slot" style="width:100%;aspect-ratio:3 / 4;border-radius:14px;background:#EEF2F7;font-size:13px;box-shadow:0 20px 50px rgba(35,63,103,.14)">Visuel J'y serai</div>
+</div>
+</div>
+</section>
+
+<section style="padding:96px 0;border-top:1px solid #E7EBF0">
+<div class="w" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:64px;align-items:center">
+<img src="assets/exposant-sur-stand.jpg" alt="Exposants et visiteurs sur un stand de salon" style="width:100%;aspect-ratio:3 / 2;border-radius:16px;background:#EEF2F7;box-shadow:0 35px 90px rgba(35,63,103,.17),0 8px 25px rgba(35,63,103,.08);display:block;box-sizing:border-box;object-fit:cover">
+<div>
+<p style="margin:0 0 10px;font-size:14px;font-weight:600;color:#1768E5">Digitalyx Business</p>
+<h2 class="h2" style="margin:0 0 26px;font-size:46px;line-height:1.06;letter-spacing:-0.04em;font-weight:600">Exposants : captez vos visiteurs et développez votre réseau.</h2>
+<div style="display:flex;flex-direction:column;gap:12px;margin-bottom:30px;font-size:16px;color:#101D35">
+<span style="display:flex;align-items:center;gap:10px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#249C72" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"></path></svg>Scan du badge avec l'application Exhibitor</span>
+<span style="display:flex;align-items:center;gap:10px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#249C72" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"></path></svg>Networking entre exposants</span>
+<span style="display:flex;align-items:center;gap:10px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#249C72" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"></path></svg>Diffusion d'annonces</span>
+</div>
+<a class="bo" href="business.html">En savoir plus</a>
+</div>
+</div>
+</section>
+
+<section style="padding:40px 0 96px">
+<div class="w">
+<h2 class="h2" style="margin:0 0 40px;font-size:52px;line-height:1.05;letter-spacing:-0.04em;font-weight:600">Ce qu'en disent <span style="color:#1768E5">les organisateurs</span></h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px">
+<div class="cd"><p style="margin:0 0 24px;font-size:18px;line-height:1.6">« [Citation à fournir] »</p><div style="display:flex;gap:12px;align-items:center;border-top:1px solid #E7EBF0;padding-top:18px"><div data-picture-slot class="slot" style="width:44px;height:44px;border-radius:50%;background:#EEF2F7;font-size:10px;padding:2px">Photo</div><div><p style="margin:0;font-weight:600;font-size:15px">[Nom], [fonction]</p><p style="margin:2px 0 0;font-size:13px;color:#5E6B81">[Événement]</p></div></div></div>
+<div class="cd"><p style="margin:0 0 24px;font-size:18px;line-height:1.6">« [Citation à fournir] »</p><div style="display:flex;gap:12px;align-items:center;border-top:1px solid #E7EBF0;padding-top:18px"><div data-picture-slot class="slot" style="width:44px;height:44px;border-radius:50%;background:#EEF2F7;font-size:10px;padding:2px">Photo</div><div><p style="margin:0;font-weight:600;font-size:15px">[Nom], [fonction]</p><p style="margin:2px 0 0;font-size:13px;color:#5E6B81">[Événement]</p></div></div></div>
+<div class="cd"><p style="margin:0 0 24px;font-size:18px;line-height:1.6">« [Citation à fournir] »</p><div style="display:flex;gap:12px;align-items:center;border-top:1px solid #E7EBF0;padding-top:18px"><div data-picture-slot class="slot" style="width:44px;height:44px;border-radius:50%;background:#EEF2F7;font-size:10px;padding:2px">Photo</div><div><p style="margin:0;font-weight:600;font-size:15px">[Nom], [fonction]</p><p style="margin:2px 0 0;font-size:13px;color:#5E6B81">[Événement]</p></div></div></div>
+</div>
+</div>
+</section>
+
+<section style="padding:0 0 96px">
+<div class="w">
+<div style="position:relative;overflow:hidden;border-radius:25px;background:#1768E5;color:#fff;padding:84px 30px;min-height:420px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-sizing:border-box">
+<div aria-hidden="true" style="position:absolute;width:420px;height:420px;left:-150px;top:-170px;border:1px solid rgba(255,255,255,.1);border-radius:50%;box-shadow:0 0 0 70px rgba(255,255,255,.025),0 0 0 140px rgba(255,255,255,.02)"></div>
+<div aria-hidden="true" style="position:absolute;width:380px;height:380px;right:-130px;bottom:-190px;border:1px solid rgba(255,255,255,.1);border-radius:50%;box-shadow:0 0 0 70px rgba(255,255,255,.025),0 0 0 140px rgba(255,255,255,.02)"></div>
+<h2 class="h2" style="position:relative;margin:0;max-width:760px;font-size:52px;line-height:1.1;letter-spacing:-0.035em;font-weight:600;text-transform:uppercase;color:#fff">Vous préparez un événement ?</h2>
+<p style="position:relative;margin:18px 0 0;font-size:18px;line-height:1.6;color:#E3EEFF">Recevez une démonstration adaptée à votre événement.</p>
+<div style="position:relative;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:34px">
+<a class="bo" href="contact.html" style="color:#1768E5;border-color:#fff;box-shadow:0 12px 28px rgba(7,42,95,.2)">Demander une démo →</a>
+<a class="bo" href="#" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.5);box-shadow:none">Nous écrire sur WhatsApp</a>
+</div>
+</div>
+</div>
+</section>
+
+<footer style="border-top:1px solid #E7EBF0;padding:56px 0 40px;background:#fff">
+<div class="w">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:40px">
+<div>
+<p style="display:flex;align-items:center;gap:9px;margin:0 0 16px"><span style="width:26px;height:26px;border-radius:8px;background:#1768E5;color:#fff;display:flex;align-items:center;justify-content:center"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"></path></svg></span><b style="font-size:19px;letter-spacing:-0.6px">DIGITALYX</b></p>
+<p style="margin:0 0 14px;font-size:15px;line-height:1.6;color:#5E6B81">La solution digitale d'accréditation pour les événements professionnels.</p>
+<p style="margin:0;font-size:13px;font-weight:600">Powered by INOVYX TECH</p>
+</div>
+<div>
+<p style="margin:0 0 14px;font-size:14px;font-weight:600">Pages</p>
+<div style="display:flex;flex-direction:column;gap:10px;font-size:15px"><a href="index.html" style="color:#5E6B81;text-decoration:none">Accueil</a><a href="solution.html" style="color:#5E6B81;text-decoration:none">Solution</a><a href="business.html" style="color:#5E6B81;text-decoration:none">Digitalyx Business</a><a href="materiel.html" style="color:#5E6B81;text-decoration:none">Matériel</a><a href="references.html" style="color:#5E6B81;text-decoration:none">Références</a><a href="jyserai.html" style="color:#5E6B81;text-decoration:none">J'y serai</a><a href="contact.html" style="color:#5E6B81;text-decoration:none">Contact et démo</a></div>
+</div>
+<div>
+<p style="margin:0 0 14px;font-size:14px;font-weight:600">Contacts</p>
+<p style="margin:0;font-size:15px;line-height:2;color:#5E6B81">+225 27 22 36 59 13<br>+225 05 86 72 47 63<br>sales@inovyx.net</p>
+</div>
+<div>
+<p style="margin:0 0 14px;font-size:14px;font-weight:600">Suivez-nous</p>
+<div style="display:flex;gap:10px;margin-bottom:18px">
+<a href="#" aria-label="LinkedIn" style="width:44px;height:44px;border-radius:12px;border:1px solid #E7EBF0;color:#101D35;display:flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:14px">in</a>
+<a href="#" aria-label="Facebook" style="width:44px;height:44px;border-radius:12px;border:1px solid #E7EBF0;color:#101D35;display:flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:14px">f</a>
+<a href="#" aria-label="Instagram" style="width:44px;height:44px;border-radius:12px;border:1px solid #E7EBF0;color:#101D35;display:flex;align-items:center;justify-content:center;text-decoration:none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle></svg></a>
+</div>
+<a href="#" style="color:#5E6B81;font-size:14px">Mentions légales</a>
+</div>
+</div>
+<p style="margin:44px 0 0;padding-top:22px;border-top:1px solid #E7EBF0;font-size:13px;color:#5E6B81">© 2026 Digitalyx · INOVYX TECH, Abidjan</p>
+</div>
+</footer>
+
+<a class="wa" href="#" aria-label="Écrire sur WhatsApp" style="width:60px;height:60px;border-radius:50%;background:#1FA855;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 28px rgba(0,0,0,.2)"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 21l1.9-5.2A8 8 0 1 1 21 12z"></path></svg></a>
+</div>
+<script>
+document.querySelectorAll('form').forEach(function(f){
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var ok=f.closest('[data-if]');
+    if(ok&&ok.dataset.if==='notSent'){ok.hidden=true;var s=ok.parentNode.querySelector('[data-if="sent"]');if(s)s.hidden=false;}
+  });
+});
+document.querySelectorAll('[data-reset]').forEach(function(b){
+  b.addEventListener('click',function(){
+    var p=b.closest('[data-if]').parentNode;
+    p.querySelector('[data-if="sent"]').hidden=true;p.querySelector('[data-if="notSent"]').hidden=false;
+  });
+});
+</script>
 </body>
 </html>
