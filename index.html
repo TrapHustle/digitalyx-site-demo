@@ -25,6 +25,28 @@ h1,h2,h3{font-family:Geist,'DM Sans',system-ui,sans-serif}
 .bur{display:none}.wa{position:fixed;right:24px;bottom:24px;z-index:20}
 @media (max-width:980px){.mn .lk{display:none}.bur{display:inline-flex}.big{grid-template-columns:minmax(0,1fr);gap:12px}.h1{font-size:44px!important}.h2{font-size:34px!important}.ph,.ts{display:none!important}.stg{height:300px!important}.pic{width:100%!important;height:100%!important}}
 /*tel*/@media (max-width:560px){.w{padding-left:20px!important;padding-right:20px!important}.mn{gap:10px}.mn a.bp,.mn a.pl{display:none!important}.h1{font-size:36px!important;line-height:1.08!important}.h2{font-size:30px!important}.h2s{font-size:26px!important}.sec{padding-top:56px!important;padding-bottom:56px!important}.cd{padding:22px}.bp,.bo,.pl{white-space:normal;text-align:center}.stg{height:260px!important}}
+
+/* Bannière : vidéo floutée sous voile blanc + iPhone 16 Pro */
+.hv{position:relative;overflow:hidden;background:#fff}
+.hv-bg{position:absolute;left:-80px;top:-80px;width:calc(100% + 160px);height:calc(100% + 160px);object-fit:cover;filter:blur(36px) saturate(1.15);pointer-events:none}
+.hv-veil{position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.93) 0,rgba(255,255,255,.84) 50%,rgba(255,255,255,.62) 100%)}
+.hv-in{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:56px;padding-top:64px;padding-bottom:80px}
+.hv-txt{flex:1 1 520px;min-width:0}
+.hv-ph{flex:0 0 auto;margin:0 auto}
+.hv-stat{display:flex;align-items:center;gap:14px;margin-top:48px;padding-top:24px;border-top:1px solid rgba(16,29,53,.12);max-width:520px}
+.hv-stat b{font-family:Geist,'DM Sans',sans-serif;font-size:44px;line-height:1;font-weight:600;letter-spacing:-0.04em;color:#1768E5}
+.hv-stat span{font-size:15px;line-height:1.4;color:#5E6B81;max-width:320px}
+.ip{--w:280px;position:relative;width:var(--w);aspect-ratio:1206/2622}
+.ip-b{position:absolute;width:3px;border-radius:3px 0 0 3px;background:linear-gradient(90deg,#6E6C68,#B5B2AC)}.ip-r{border-radius:0 3px 3px 0}
+.ip-f{position:absolute;inset:0;box-sizing:border-box;padding:3px;border-radius:calc(var(--w)*.185);background:linear-gradient(145deg,#C9C6BF 0,#8E8B85 22%,#D7D4CE 50%,#7D7A74 78%,#BAB7B0 100%);box-shadow:0 40px 90px rgba(35,63,103,.30),0 10px 28px rgba(35,63,103,.14)}
+.ip-s{position:relative;width:100%;height:100%;box-sizing:border-box;padding:calc(var(--w)*.03);border-radius:calc(var(--w)*.185 - 3px);background:#000;overflow:hidden}
+.ip-s video{display:block;width:100%;height:100%;object-fit:cover;border-radius:calc(var(--w)*.155 - 3px);background:#000}
+.ip-di{position:absolute;left:50%;top:calc(var(--w)*.04);width:calc(var(--w)*.3);height:calc(var(--w)*.1);transform:translateX(-50%);border-radius:999px;background:#000}
+.ip-tag{position:absolute;left:calc(var(--w)*-.12);top:12%;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:#fff;color:#101D35;border:1px solid #E7EBF0;font-size:13px;font-weight:600;white-space:nowrap;box-shadow:0 14px 40px rgba(40,63,94,.18)}
+.ip-tag span{width:8px;height:8px;border-radius:50%;background:#FA8D11}
+@media (max-width:980px){.hv-veil{background:linear-gradient(180deg,rgba(255,255,255,.93) 0,rgba(255,255,255,.86) 45%,rgba(255,255,255,.7) 100%)}.hv-in{gap:44px;padding-top:40px;padding-bottom:56px}}
+@media (max-width:560px){.ip{--w:240px}.hv-btn a{flex:1 1 100%}.hv-stat b{font-size:40px}.hv-stat span{font-size:14px}}
+@media (prefers-reduced-motion:reduce){.hv-bg{display:none}}
 </style>
 </head>
 <body>
@@ -51,30 +73,28 @@ h1,h2,h3{font-family:Geist,'DM Sans',system-ui,sans-serif}
 </div>
 </header>
 
-<section style="background:radial-gradient(circle at 0% 38%,#E3EEFF 0,rgba(227,238,255,0) 30%),radial-gradient(circle at 100% 62%,#ECE8FF 0,rgba(236,232,255,0) 28%),#FBFCFE;overflow:hidden">
-<div class="w" style="display:flex;flex-wrap:wrap;align-items:center;gap:56px;padding-top:88px;padding-bottom:112px">
-<div style="flex:1 1 500px;min-width:0">
+<section class="hv">
+<video class="hv-bg" src="assets/video-arrivee-sirexe-2026-verticale.mp4" poster="assets/sirexe-video-affiche.jpg" muted autoplay loop playsinline preload="auto" aria-hidden="true" tabindex="-1"></video>
+<div class="hv-veil" aria-hidden="true"></div>
+<div class="w hv-in">
+<div class="hv-txt">
 <p style="margin:0 0 18px;font-size:14px;font-weight:600;color:#1768E5">Accréditation · Badges · Contrôle d'accès</p>
 <h1 class="h1" style="margin:0;font-size:58px;line-height:1.04;letter-spacing:-0.045em;font-weight:600">De l'inscription à l'émargement, <span style="color:#1768E5">gérez toutes vos accréditations.</span></h1>
 <p style="margin:26px 0 0;max-width:520px;font-size:19px;line-height:1.68;color:#5E6B81">Inscriptions en ligne, badges nominatifs imprimés sur place, accès contrôlés et rapports en temps réel.</p>
-<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:34px">
+<div class="hv-btn" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:34px">
 <a class="bp" href="contact.html">Demander une démo →</a>
 <a class="bo" href="solution.html">Voir la solution</a>
 </div>
+<div class="hv-stat"><b>15</b><span>postes déployés au SIREXE 2026, la vidéo a été filmée sur place.</span></div>
 </div>
-<div class="stg" style="flex:1 1 460px;min-width:0;position:relative;height:540px">
-<img src="assets/bornes-kiosk-gros-plan-main.jpg" alt="Une participante touche l'écran d'une borne Kiosk Digitalyx" class="pic" style="position:absolute;left:0;top:0;width:84%;height:88%;border:1px solid #DFE6F0;border-radius:18px;background:#EEF2F7;box-shadow:0 35px 90px rgba(35,63,103,.17),0 8px 25px rgba(35,63,103,.08);display:block;box-sizing:border-box;object-fit:cover">
-<div class="ts" style="position:absolute;left:-20px;bottom:28px;width:240px;padding:14px;display:flex;align-items:center;gap:12px;border:1px solid #E7EBF0;border-radius:14px;background:rgba(255,255,255,.96);box-shadow:0 14px 40px rgba(40,63,94,.18);box-sizing:border-box">
-<span style="width:34px;height:34px;flex:none;border-radius:50%;background:#249C72;color:#fff;display:flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"></path></svg></span>
-<span style="display:flex;flex-direction:column;gap:2px"><b style="font-size:14px">Badge imprimé</b><span style="font-size:12px;color:#5E6B81">[Nom du participant] · Délégation</span></span>
-</div>
-<div class="ph" role="img" aria-label="Téléphone affichant un accès autorisé par Digitalyx Check" style="position:absolute;right:0;bottom:0;width:190px;height:390px;border-radius:38px;padding:8px;background:#1B1E25;box-shadow:0 0 0 1px #4A505E inset,0 40px 90px -30px rgba(5,11,26,.6);box-sizing:border-box">
-<div style="width:100%;height:100%;border-radius:31px;overflow:hidden;background:#0E7C47;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:20px;box-sizing:border-box">
-<span style="width:60px;height:60px;border-radius:50%;background:rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"></path></svg></span>
-<b style="font-family:Geist,'DM Sans',sans-serif;font-size:20px;letter-spacing:-0.02em">Accès autorisé</b>
-<span style="font-size:13px;opacity:.9">[Nom du participant]<br>Zone plénière</span>
-<span style="margin-top:28px;font-size:12px;font-weight:600;opacity:.85">Digitalyx Check</span>
-</div>
+<div class="hv-ph">
+<div class="ip">
+<span class="ip-b" style="left:-2px;top:17%;height:3.5%"></span><span class="ip-b" style="left:-2px;top:24%;height:6.5%"></span><span class="ip-b" style="left:-2px;top:32.5%;height:6.5%"></span><span class="ip-b ip-r" style="right:-2px;top:26%;height:11%"></span><span class="ip-b ip-r" style="right:-2px;top:52%;height:6%"></span>
+<div class="ip-f"><div class="ip-s">
+<video src="assets/video-arrivee-sirexe-2026-verticale.mp4" poster="assets/sirexe-video-affiche.jpg" muted autoplay loop playsinline preload="auto" aria-label="Vidéo : arrivée des participants au SIREXE 2026"></video>
+<span class="ip-di" aria-hidden="true"></span>
+</div></div>
+<span class="ip-tag"><span></span>En action · SIREXE 2026</span>
 </div>
 </div>
 </div>
