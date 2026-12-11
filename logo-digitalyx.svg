@@ -1,0 +1,11 @@
+<svg width="350" height="100" viewBox="0 0 350 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect x="5" y="5" width="90" height="90" rx="22" fill="#004FB6"/>
+    
+    <path d="M30 25 H55 C72 25 82 35 82 50 C82 65 72 75 55 75 H30 V25 Z" fill="white"/>
+    
+    <path d="M42 37 H52 C60 37 66 42 66 50 C66 58 60 63 52 63 H42 V37 Z" fill="#004FB6"/>
+  
+    <text x="110" y="70" fill="#004FB6" style="font-family: 'Arial Black', sans-serif; font-weight: 900;  font-size: 42px; letter-spacing: -2px;">DIGITALYX</text>
+    
+    <circle cx="330" cy="68" r="6" fill="#F59E0B"/>
+  </svg>
